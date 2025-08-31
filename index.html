@@ -1,0 +1,228 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafli — UI/UX Designer & Front-End Developer</title>
+  <meta name="description" content="Portofolio Rafli — UI/UX Designer & Front-End Developer. Proyek, keahlian, dan cara menghubungi." />
+  <style>
+    /* Google Inter-ish font import */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa6b2;
+      --accent:#7c3aed; /* purple */
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(180deg,#071028 0%, #07172a 100%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:32px;
+      display:flex;
+      justify-content:center;
+    }
+    .wrap{width:100%;max-width:1100px}header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  margin-bottom:28px;\    }
+.brand{
+  display:flex;gap:12px;align-items:center
+}
+.avatar{
+  width:56px;height:56px;border-radius:12px;overflow:hidden;flex-shrink:0;background:linear-gradient(135deg,var(--accent),#4c1d95);
+  display:grid;place-items:center;font-weight:700;font-size:20px;color:white;
+}
+.brand h1{margin:0;font-size:18px;letter-spacing:0.6px}
+.brand p{margin:0;font-size:12px;color:var(--muted)}
+
+nav{display:flex;gap:12px}
+a.btn-link{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:14px}
+a.btn-cta{background:linear-gradient(90deg,var(--accent),#5b21b6);padding:8px 14px;border-radius:12px;color:white;text-decoration:none;font-weight:600}
+
+.grid{
+  display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start
+}
+@media (max-width:980px){
+  .grid{grid-template-columns:1fr}
+  header{flex-direction:column;align-items:flex-start}
+  .avatar{width:64px;height:64px}
+}
+
+/* Main card */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:28px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(3,6,23,0.6);}
+.hero{display:flex;gap:20px;align-items:center}
+.hero .info{flex:1}
+.role{display:inline-block;background:linear-gradient(90deg, rgba(124,58,237,0.12), rgba(92,53,204,0.08));padding:6px 10px;border-radius:999px;color:var(--accent);font-weight:700;font-size:13px}
+h2{margin:8px 0 6px;font-size:28px}
+p.lead{color:var(--muted);margin:0 0 14px}
+.cta-row{display:flex;gap:12px;margin-top:14px}
+
+/* Projects */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+@media (max-width:680px){.projects{grid-template-columns:1fr}}
+.project{background:var(--glass);padding:12px;border-radius:14px;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.03)}
+.project h3{margin:0;font-size:16px}
+.project p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+/* Sidebar */
+.aside{position:relative}
+.card.aside-card{padding:18px}
+.about p{color:var(--muted);font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+.contact{margin-top:16px}
+.contact a{display:inline-block;text-decoration:none;color:var(--accent);font-weight:700}
+
+footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+/* small utilities */
+.muted{color:var(--muted)}
+.projects .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+
+/* subtle hover */
+.project:hover{transform:translateY(-6px);transition:all .25s ease;box-shadow:0 10px 30px rgba(4,6,20,0.6)}
+.card{transition:transform .18s ease}
+
+/* footer CTA */
+.download-btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.04);text-decoration:none;color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="avatar">R</div>
+        <div>
+          <h1>Rafli</h1>
+          <p>UI/UX Designer & Front‑End Developer</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn-link" href="#projects">Proyek</a>
+        <a class="btn-link" href="#skills">Keahlian</a>
+        <a class="btn-cta" href="#contact">Hubungi</a>
+      </nav>
+    </header><main class="grid">
+  <section class="card">
+    <div class="hero">
+      <div class="info">
+        <span class="role">Design + Frontend</span>
+        <h2>Hi, saya Rafli — saya merancang antarmuka yang indah dan membangun frontend yang rapi.</h2>
+        <p class="lead">Saya membuat produk yang mudah digunakan, fokus pada pengalaman pengguna, dan implementasi kode yang terstruktur. Saya menikmati prototyping, design systems, dan membangun komponen UI yang dapat di-scale.</p>
+        <div class="cta-row">
+          <a class="btn-cta" href="#projects">Lihat Proyek</a>
+          <a class="download-btn" href="#contact">Download CV</a>
+        </div>
+
+        <div id="projects" style="margin-top:20px">
+          <h3 style="margin-bottom:10px">Proyek Pilihan</h3>
+          <div class="projects">
+            <article class="project">
+              <h3>Dashboard Analitik</h3>
+              <p>Mendesain dan mengimplementasikan dashboard analitik untuk aplikasi SaaS—komponen dapat digunakan ulang & responsive.</p>
+              <div class="meta"><span>Figma → React</span><span>2024</span></div>
+            </article>
+
+            <article class="project">
+              <h3>Aplikasi Mobile Finansial</h3>
+              <p>Prototype alur onboarding & fitur transfer dengan micro-interactions dan user testing.</p>
+              <div class="meta"><span>Figma → Prototype</span><span>2023</span></div>
+            </article>
+
+            <article class="project">
+              <h3>Website Portofolio</h3>
+              <p>Landing page personal yang ringan dan cepat, built with semantic HTML & accessible components.</p>
+              <div class="meta"><span>HTML/CSS</span><span>2024</span></div>
+            </article>
+
+            <article class="project">
+              <h3>Design System</h3>
+              <p>Mendesain pattern library termasuk token warna, tipografi, dan komponen dasar untuk tim produk.</p>
+              <div class="meta"><span>Figma → Storybook</span><span>2022</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <aside style="width:260px;">
+        <div class="card aside-card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div style="width:64px;height:64px;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,var(--accent),#4c1d95);display:grid;place-items:center;font-weight:700;font-size:26px;color:white">R</div>
+            <div>
+              <strong>Rafli</strong>
+              <div class="muted" style="font-size:13px">UI/UX & Frontend</div>
+            </div>
+          </div>
+
+          <div class="about" style="margin-top:12px">
+            <p>Saya fokus pada pembuatan antarmuka yang jelas, aksesibel, dan berorientasi pengguna. Saya biasa bekerja dengan tim produk untuk menyederhanakan alur dan meningkatkan konversi.</p>
+          </div>
+
+          <div id="skills" style="margin-top:12px">
+            <h4 style="margin:0 0 8px 0">Keahlian</h4>
+            <div class="skills">
+              <span class="skill">Figma</span>
+              <span class="skill">React</span>
+              <span class="skill">HTML & CSS</span>
+              <span class="skill">Accessibility</span>
+              <span class="skill">Design Systems</span>
+              <span class="skill">User Research</span>
+            </div>
+          </div>
+
+          <div class="contact">
+            <h4 style="margin:12px 0 6px 0">Hubungi</h4>
+            <div class="muted">Email</div>
+            <a href="mailto:raflidoang94@gmail.com">raflidoang94@gmail.com</a>
+
+            <div style="margin-top:10px">
+              <a class="download-btn" href="#" style="text-decoration:none">Unduh Portofolio (PDF)</a>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Rafli — UI/UX Designer & Front‑End Developer
+    </footer>
+  </section>
+
+  <!-- right column for extras on large screens (kept simple) -->
+  <aside class="aside">
+    <div class="card">
+      <h4 style="margin-top:0">Tentang Saya</h4>
+      <p class="muted">Saya menerima pekerjaan freelance dan kontrak jangka pendek. Fokus pada desain produk digital, prototyping cepat, dan implementasi frontend yang accessible.</p>
+
+      <div style="margin-top:12px">
+        <strong>Tarif (contoh)</strong>
+        <p class="muted" style="margin:6px 0 0">Mulai dari IDR 3.000.000 / proyek (estimasi). Hubungi untuk detail & scope.</p>
+      </div>
+
+      <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn-link" href="#">Dribbble</a>
+        <a class="btn-link" href="#">Behance</a>
+        <a class="btn-link" href="#">GitHub</a>
+      </div>
+    </div>
+  </aside>
+</main>
+
+  </div>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
